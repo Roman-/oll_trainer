@@ -42,6 +42,7 @@ OLL trainer
                 background <input type='text' value='#f5f5f5' class='settinginput' id='bgcolor_in' onchange="applystyle();" placeholder='#f5f5f5' maxlength='12'/>
               , text <input type='text' value='black' class='settinginput' id='textcolor_in' onchange="applystyle();"  placeholder='#000' maxlength='12'/>
               , links <input type='text' value='#004411' class='settinginput' id='linkscolor_in' onchange="applystyle();"  placeholder='#004411' maxlength='12'/>
+              , goal (ms) <input type='number' value = 0 class='settinginput' id='goal_in' onchange="applygoal();" placeholder=0 max=10000 title="Goal in ms to beat in each alg solve. If you beat the goal, the probability of getting the same alg will decrease. Otherwise it will increase. Leave this at 0 (default) to keep every selected alg with the same probability."/> (0 or empty to ignore dynamic weights)
               <br>
 			<span id="last_scramble">
 			Any questions/suggestions/bugs reports - post in <a href="https://www.speedsolving.com/forum/threads/oll-trainer.66924/" target="_blank" class="settings">this thread</a>
